@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="author" content="Ryllan J E Kraft" /><link rel="canonical" href="https://ryllank.github.io/esl-studio/guides/plotting.html" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>ESL Plotting Programs - ESL-Studio</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link href="../extra/extra.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "ESL Plotting Programs";
+        var mkdocs_page_input_path = "guides/plotting.md";
+        var mkdocs_page_url = "/esl-studio/guides/plotting.html";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]--> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="..">
+          <img src="../img/ESL-Studio-logo.png" class="logo" alt="Logo"/>
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption"><span class="caption-text">Home</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../index.html">ESL-Studio</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../introduction.html">Introduction</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../revision-history.html">Revision History</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">User Guide</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="overview.html">Overview of ESL-Studio</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="std-menus.html">ESL-Studio Standard Menus</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="std-entities.html">The ESL-Studio Standard Simulation Entities</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="properties.html">View and Simulation Entity Properties</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="esl-sec.html">ESL-SEC - Simulation Execution Control</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="esl-displays.html">ESL-Displays - Post Run Analysis</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">ESL Plotting Programs</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#how-esl-uses-these-programs">How ESL uses these programs</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#how-to-use-a-different-plotting-program">How to use a different plotting program</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#other-inputs-to-the-plotting-programs">Other inputs to the plotting programs</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#plotting-commands">Plotting Commands</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#basic-commands">Basic Commands</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#dataset-commands">Dataset Commands</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#data-commands">Data Commands</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#axes-commands">Axes Commands</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#strings-commands">Strings Commands</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#styles-commands">Styles Commands</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#the-convertdisplayfile-program">The convertDisplayFile program</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">ESL-Studio</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">User Guide</li>
+      <li class="breadcrumb-item active">ESL Plotting Programs</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="esl-plotting-programs">ESL Plotting Programs</h1>
+<p>The ESL Software simulation product comes with a set of programs installed to
+handle plotting.</p>
+<p>They are:</p>
+<ul>
+<li>plotting.exe - this is a copy of plotting_wxogl.exe (when installed)</li>
+<li>plotting_wx.exe</li>
+<li>plotting_wxogl.exe</li>
+</ul>
+<p>There is also a program to send plot output to file as a set of plotting
+commands:</p>
+<ul>
+<li>plotting_output.exe</li>
+</ul>
+<p>Note: The same set are available under Linux without the ".exe" extension.</p>
+<p>There is also an old (obsolete) version (depending on operating system):</p>
+<ul>
+<li>plotting_olc.exe (for Windows)</li>
+<li>plotting_gtk (for Linux)</li>
+</ul>
+<p>We do not recommend that you use these unless you encounter problems with the
+newer programs (and please let us know).</p>
+<p>Also, at the end of this section, there is a description of the
+convertDisplayFile program.</p>
+<h2 id="how-esl-uses-these-programs">How ESL uses these programs</h2>
+<p>When an ESL simulation is run, any PLOT statements will open a plotting
+program window and the data specified in the PLOT statement will be shown
+in that plot.</p>
+<p>If the ESL_PLOTTING environment variable is set (which it will not be be
+default) it takes that as the path to the executable for the plotting
+program to be used. Otherwise it uses the executable file <code>plotting.exe</code>
+(<code>plotting</code> on Linux) and looks for it on the operating system's PATH.</p>
+<p>The ESL-SEC and ESL-Displays programs have their own built-in plot facilities,
+but it is possible to set an option to make use of these external plotting
+programs. In that case it works in the same way, and you can make use of
+the same methods as for ESL to change the plotting program if desired.</p>
+<h3 id="how-to-use-a-different-plotting-program">How to use a different plotting program</h3>
+<p>You may change which plotting program to use:</p>
+<ul>
+<li>by renaming an executable file to <code>plotting.exe</code> (<code>plotting</code> on Linux)
+    and ensuring on the path;</li>
+<li>alternatively, by setting the ESL_PLOTTING environment variable to point
+    to the desired plotting program.<ul>
+<li>This may be done via a system environment variable or by setting
+    it in a Command Prompt/console (terminal) window prior to running
+    ESL in that window.</li>
+</ul>
+</li>
+</ul>
+<p>The ESL installation sets a copy of the <code>plotting_wxogl.exe</code> as the default
+value <code>plotting.exe</code>. This is the fastest version suitable for run-time plots.</p>
+<p>You may prefer to use the <code>plotting_wx.exe</code> version if you are aiming to
+save or print out the plots, for example for publication, as the rendering
+is slightly different.</p>
+<p>When an ESL simulation is plotting, it streams a set of commands to the
+plotting program.</p>
+<p>The <code>plotting_output.exe</code> command is made available to output the plotting
+commands to a file (one for each PLOT statement). You may wish to set this
+up as above in place of a graphical plotting program, in order to see and
+analyse the raw plot commands (for instance, to convert and send to another
+plot utility program).</p>
+<h3 id="other-inputs-to-the-plotting-programs">Other inputs to the plotting programs</h3>
+<p>The graphical plotting programs support two additional ways to input plotting
+commands.</p>
+<p>The plotting programs may be invoked with a file as argument. The program
+will read the file which should contain a set of plotting commands (one per
+line), and display appropriately.</p>
+<p>A menu option, View &gt; Input, on the plotting program menu bar will open a
+text entry area at the bottom of the window, and a single plotting command
+may be entered there. This may be used, for instance, with the string commands
+to add or change the <code>xytitles</code>, <code>labels</code> or <code>headers</code> and <code>footers</code> prior
+to saving or printing a plot.</p>
+<p>Note: A useful command is the <code>include</code> command, which allow you to input
+a set of commands from a file you have prepared earlier.</p>
+<p>The set of plotting commands is given below.</p>
+<h2 id="plotting-commands">Plotting Commands</h2>
+<p>Commands applied in sequence override previous ones, except that the use of a
+star (*) for a parameter (or, in some commands, skipped later arguments) generally
+implies leave the previous value as it was.</p>
+<h3 id="basic-commands">Basic Commands</h3>
+<p><code>stop</code></p>
+<ul>
+<li>Stop reading commands.</li>
+</ul>
+<p><code>close</code></p>
+<ul>
+<li>Close the plotting window.</li>
+</ul>
+<p><code>include &lt;filename&gt;</code></p>
+<ul>
+<li>Take commands from the filename. The filename string must be
+  enclosed in double-quotes (").</li>
+</ul>
+<p><code>title &lt;header&gt;</code></p>
+<ul>
+<li>Set the window title (caption). The title string must be enclosed
+  in double-quotes (").</li>
+</ul>
+<p><code>geometry x y width height</code></p>
+<ul>
+<li>Set the window position (top left corner) and size in screen
+  coordinates.
+  If not all values are given, or it is not a number (for instance
+  a star (*)) then the coordinate or size is left unchanged.</li>
+</ul>
+<p><code>refresh</code></p>
+<ul>
+<li>Refresh the plot.</li>
+</ul>
+<p><code>clear</code></p>
+<ul>
+<li>Clear the plot.</li>
+</ul>
+<h3 id="dataset-commands">Dataset Commands</h3>
+<p><code>points &lt;nrPoints&gt;</code></p>
+<ul>
+<li>Declare that data will be in an "array" form, that is an x-value
+  and <nrPoints> y-values. There will be <nrPoints> datasets
+  which all have common x-values (and so are always the same length).
+  Any previous datasets will be cleared (indexing of sets begins again at 0).</li>
+</ul>
+<p><code>addpoints &lt;nrPoints&gt;</code></p>
+<ul>
+<li>Declare additional datasets, and that following this command, data
+  for these datasets alone will be presented in "array" form, that is
+  an x-value and <nrPoints> y-values. There will be <nrPoints> additional
+  datasets which all have common x-values (and so are always the same
+  length).
+  Any previous datasets will be retained (though no data can be added to
+  them), and the new ones will be added to the plot.</li>
+</ul>
+<p><code>datasets &lt;nrDatasets&gt;</code></p>
+<ul>
+<li>Declare that data will be in a "general" form, that is an x-value
+  &amp; y-value pair and (optionally) a dataset-index (range 0..<nrDatasets>-1).
+  There will be <nrDatasets> datasets which each have their own (independent)
+  x-values (and so may not have the same length).
+  Any previous datasets will be cleared (indexing of sets begins again at 0).</li>
+</ul>
+<p><code>adddatasets &lt;nrDatasets&gt;</code></p>
+<ul>
+<li>Declare additional datasets, and that following this command, data
+  for these [and other] datasets will be presented in "general" form,
+  that is an x-value &amp; y-value pair and (optionally) a dataset-index.
+  There will be <nrDatasets> additional datasets which have their own
+  (independent) x-values (and so may not have the same length).
+  Any previous datasets will be retained (though no data can be added to
+  points datasets/them]), and the new ones will be added to the plot.</li>
+</ul>
+<h3 id="data-commands">Data Commands</h3>
+<p>For the "array" form, i.e. after a 'points' command:</p>
+<p><code>[ data ] &lt;x-value&gt; &lt;y-value&gt; ...</code></p>
+<ul>
+<li>Update the graph with a new x value and all the y values (nrPoints of
+  them).
+  Note: The number of values supplied must be one more than the number of
+  sets, or if less, absent <y-values> will be treated as holes.
+  If a <y-value> is a star (*) then a 'hole' will be inserted.</li>
+</ul>
+<p>For the "general" form, i.e. after a 'datasets' command:</p>
+<p><code>[ data ] &lt;x-value&gt; &lt;y-value&gt; [ &lt;dataset-index&gt; ]</code></p>
+<ul>
+<li>Update the graph with a new <x-value> <y-value> pair in the
+  <dataset-index> dataset. Sets are indexed from zero. If no <dataset-index>
+  is given (or it is invalid), the current one (initially zero) is used.
+  The current dataset-index is changed (to <dataset-index>) by this command.
+  If the <dataset-index> is a plus (+) then the current dataset-index is
+  incremented, and cycles back to 0 to increment the last dataset.
+  If the <y-value> is a star (*) then a 'hole' will be inserted.</li>
+</ul>
+<h3 id="axes-commands">Axes Commands</h3>
+<p><code>axes &lt;xMin&gt; &lt;xMax&gt; &lt;yMin&gt; &lt;yMax&gt;</code></p>
+<ul>
+<li>Set x &amp; y axes min and max values.
+  If a value is a star (*) then the default axis mechanism is used.</li>
+</ul>
+<p><code>xaxis &lt;min&gt; &lt;max&gt; &lt;autoScale&gt; &lt;nDivs&gt; &lt;originPlacement &lt;grid&gt; &lt;log&gt;</code></p>
+<ul>
+<li>Set x-axis properties. They are:</li>
+<li>the min and max values (see also "axes"),</li>
+<li>whether to autoScale the axis when data points go beyond the
+    max and min (0=don't, 1=do auto-scale)</li>
+<li>the number of divisions to show on the axis (0=auto, 1=no mark(=1 division), 2=1 mark),</li>
+<li>the placement of the origin (0=Auto, 1=Zero, 2=Min, 3=Max),</li>
+<li>the display of the grid (0=do not show grid, 1=display grid),</li>
+<li>display axis logarithmically (0=linear axis, 1=logarithmic axis)
+  If a value is a star (*) then the axis property is left unchanged.</li>
+</ul>
+<p><code>yaxis &lt;min&gt; &lt;max&gt; &lt;autoScale&gt; &lt;nDivs&gt; &lt;originPlacement &lt;grid&gt; &lt;log&gt;</code></p>
+<ul>
+<li>Set y-axis properties. They are:</li>
+<li>the min and max values (see also "axes"),</li>
+<li>whether to autoScale the axis,</li>
+<li>the number of divisions to show on the axis,</li>
+<li>the placement of the origin (0=Auto, 1=Zero, 2=Min, 3=Max),</li>
+<li>the display of the grid (0=do not show grid, 1=display grid),</li>
+<li>display axis logarithmically (0=linear axis, 1=logarithmic axis)
+  If a value is a star (*) then the axis property is left unchanged.</li>
+</ul>
+<h3 id="strings-commands">Strings Commands</h3>
+<p><code>headers [ &lt;header&gt; ... ]</code></p>
+<ul>
+<li>Set the headers. The strings must be enclosed in
+  double-quotes (").
+  If a star (*) is used then the header is left unchanged.
+  If no strings are given the headers are cleared.</li>
+</ul>
+<p><code>footers [ &lt;footer&gt; ... ]</code></p>
+<ul>
+<li>Set the footers. The strings must be enclosed in
+  double-quotes (").
+  If a star (*) is used then the footer is left unchanged.
+  If no strings are given the footers are cleared.</li>
+</ul>
+<p><code>xytitles [ &lt;x-title&gt; &lt;y-title&gt; ]</code></p>
+<ul>
+<li>Set the x &amp; y axis titles. The strings must be enclosed in
+  double-quotes ("). A null string ("") for either axis title
+  suppresses that axis title.
+  If no strings are given the axis titles are cleared.</li>
+</ul>
+<p><code>labels [ &lt;y-label&gt; ... ]</code></p>
+<ul>
+<li>Set labels for each dataset. The strings must be enclosed in
+  double-quotes ("). A null string ("") in the set of labels
+  suppresses that label.
+  If a star (*) is used then the label is left unchanged.
+  If no strings are given the labels are cleared.</li>
+</ul>
+<h3 id="styles-commands">Styles Commands</h3>
+<p><code>styles &lt;y-plot-style&gt; ...</code></p>
+<ul>
+<li>Set the plot style for each dataset. The <y-plot-style> can be:
+  1 = plot solid line between points
+  2 = plot symbol at points
+  3 = plot solid line between and symbol at points.
+  If a star (*) is used then the plot style is left unchanged.
+  If no styles are given all plot styles return to the defaults.</li>
+</ul>
+<h2 id="the-convertdisplayfile-program">The convertDisplayFile program</h2>
+<p>The convertDisplayFile program plots or converts an ESL display file
+(i.e. either a prepare (.dsp) or tabulate (.tab) file) to another format.</p>
+<pre><code>Usage: convertDisplayFile [option] ESL-display-file [output-file]
+where option:
+[none] - convert ESL-display-file a prepare or tabulate file to the opposite
+-csv   - convert the ESL-display-file to a comma separated values file
+-tsv   - convert the ESL-display-file to a tab separated values file
+-plot  - plot the ESL-display-file (any output-file is ignored)
+</code></pre>
+<p>To plot a display file use the option '-plot' without an output file.
+This is usually done for a prepare file but will also work for a
+tabulate file.</p>
+<p>To change the format from a prepare file to a tabulate file, or vice
+versa, use no option. To convert a display file into a textual format
+suitable for importing in to other programs, such as spreadsheet
+applications (e.g. Microsoft Excel or LibreOffice Calc) the options
+'-csv' and '-tsv' may used to create 'comma separated values' or 'tab
+separated values' output files.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="esl-displays.html" class="btn btn-neutral float-left" title="ESL-Displays - Post Run Analysis"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+      <p>Copyright (c) 2026 Ryllan J E Kraft</p>
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="esl-displays.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
